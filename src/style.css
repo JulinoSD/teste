@@ -12,7 +12,7 @@ a{
     text-decoration: none;
 }
 .hero{
-    background: url('./bg_2.jpg') center;
+    background: url('./bg_1.jpg') center;
     background-size: cover;
     height: 100vh;
     width: 100vw;
@@ -21,7 +21,7 @@ a{
 .navigation{
     display: grid;
     grid-template-columns: 5rem auto;
-    background: #0006;
+    background: hsl(190 80% 10/.5);
     padding: 0.8rem 3rem;
     text-transform: capitalize;
     position: relative;
@@ -36,22 +36,29 @@ a{
     gap: 4rem;
     margin-left: auto
 }
+.nav-links>li{
+    font-weight: 900;
+}
 .info-content{
     display: grid;
     grid-template-columns: 1fr 1fr;
-}
-.info{
     position: absolute;
     top: 0;
     height: 100vh;
-    margin-right: auto;
-    width: 50%;
-    background: linear-gradient(90deg,hsl(0 0% 0%),hsl(0 0% 0%/0.9),hsl(0 0% 0%/0.7), hsl(0 0% 0%/0.5), hsl(0 0% 0%/0));
+}
+.info{
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding-inline-start: 3rem;
     row-gap: 2.2rem;
+    background: linear-gradient(90deg,
+    hsl(190 80% 10),
+    hsl(190 80% 10/.9),
+    hsl(190 80% 10/.8),
+    hsl(190 80% 10/0.7),
+    hsl(190 80% 10/0.3), 
+    hsl(190 80 10/0));
 }
 .info .social-name{
     text-transform: uppercase;
@@ -68,7 +75,7 @@ a{
     border: none;
     background: none;
     outline: 1px solid #fff;
-    padding-block: 0.4rem;
+    padding-block: 0.8rem;
     text-transform: capitalize;
 }
 .info .btn-colection .btn:hover{
@@ -78,7 +85,11 @@ a{
     outline: 1px solid #fff;
     padding-block: 0.4rem;
     text-transform: capitalize;
-    color: black;
+    color: hsl(190 80% 10)
+}
+.info .btn-colection .active{
+    background: #fff;
+    color: hsl(190 80% 10)
 }
 .social-midea{
     display: grid;
@@ -86,4 +97,10 @@ a{
 }
 .social-midea i{
     font-size: 1.5em
+}
+.social-midea a{
+    align-self: center;
+    display: inline-flex;
+    align-items: center;
+    column-gap: 1rem;
 }
